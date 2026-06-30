@@ -1,0 +1,7 @@
+read
+(2, write), (1, read)
+(1, read) deleted
+(2, write)
+Group not found
+write
+User not found in group 101
